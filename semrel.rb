@@ -5,13 +5,13 @@
 class Semrel < Formula
   desc "Semantic Versioning and Conventional Commits release utility"
   homepage "https://github.com/greatliontech/semrel"
-  version "0.7.0"
+  version "0.7.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/greatliontech/semrel/releases/download/0.7.0/semrel_Darwin_x86_64.tar.gz", using: CurlDownloadStrategy
-      sha256 "b42e3abcd87e17d9d57c493e6de4db888436d179c25e666d92e56f1e1fd445f1"
+      url "https://github.com/greatliontech/semrel/releases/download/0.7.1/semrel_Darwin_x86_64.tar.gz", using: CurlDownloadStrategy
+      sha256 "f7e6cca108b6c8be8979f46c295a122006dffd518dd9e0e480e9026b38561064"
 
       define_method(:install) do
         bin.install "semrel"
@@ -21,8 +21,8 @@ class Semrel < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/greatliontech/semrel/releases/download/0.7.0/semrel_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "c177f524c6dd58ac9093a616b289658b3a34e6abba1920e0f6859433feb91f69"
+      url "https://github.com/greatliontech/semrel/releases/download/0.7.1/semrel_Darwin_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "369b9541bf6fb4548b435a29dff7be481134d251f1f369039efdb9f1f1b23e44"
 
       define_method(:install) do
         bin.install "semrel"
@@ -35,8 +35,8 @@ class Semrel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/greatliontech/semrel/releases/download/0.7.0/semrel_Linux_x86_64.tar.gz", using: CurlDownloadStrategy
-      sha256 "419845e91ac10318df258500c59b224ed9a43910ac7078c50a5fef9d61ca9500"
+      url "https://github.com/greatliontech/semrel/releases/download/0.7.1/semrel_Linux_x86_64.tar.gz", using: CurlDownloadStrategy
+      sha256 "7175e449b84ab83404a9bf3fedfe04ab92e5fa9f33f05f726307ab02602d36e1"
       define_method(:install) do
         bin.install "semrel"
         bash_completion.install "completions/semrel.bash" => "semrel"
@@ -45,8 +45,8 @@ class Semrel < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/greatliontech/semrel/releases/download/0.7.0/semrel_Linux_arm64.tar.gz", using: CurlDownloadStrategy
-      sha256 "563c5205613ea3b4325bb220d3bd506db4f18094c42b2332ffde2cf47e23391b"
+      url "https://github.com/greatliontech/semrel/releases/download/0.7.1/semrel_Linux_arm64.tar.gz", using: CurlDownloadStrategy
+      sha256 "842e41f0ffe8b01a2a37cc0cc6621cd527ad24196f3f9e8cb492678f332d3823"
       define_method(:install) do
         bin.install "semrel"
         bash_completion.install "completions/semrel.bash" => "semrel"
