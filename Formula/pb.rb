@@ -1,30 +1,30 @@
 class Pb < Formula
   desc "Pure-Go Protocol Buffers compiler, Git module manager, linter, and codegen"
   homepage "https://github.com/greatliontech/pb"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/greatliontech/pb/releases/download/v#{version}/pb-darwin-arm64", using: :nounzip
-      sha256 "1220dca9e812b622141a1ee118ac2e02c61c1767c8ee287540453489b9e850bd"
+      sha256 "c41cddc7e620631017109db71ab6272e9859145ee5aa9aee7567243b95144562"
     end
 
     on_intel do
       url "https://github.com/greatliontech/pb/releases/download/v#{version}/pb-darwin-amd64", using: :nounzip
-      sha256 "ba1cf4a74132b2b98b63f240f228840f91ce4d4d62149755a07329f53d6808b7"
+      sha256 "57ddae34c5da8d78d5a3a5a65e330982104d9d19573cef8eb7120a44a4edfc2a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/greatliontech/pb/releases/download/v#{version}/pb-linux-arm64", using: :nounzip
-      sha256 "4d30d5274a201d96e0c148b3f2a2b408591303a6e95bdc75c6b1f622a3fe114e"
+      sha256 "fc5087c7afb2a97c1a15a208d128d8e5465e0b614a5bfeaabeec4eaf2a11f434"
     end
 
     on_intel do
       url "https://github.com/greatliontech/pb/releases/download/v#{version}/pb-linux-amd64", using: :nounzip
-      sha256 "d9cc5137a5754d6d924256c40592e0bf19c8f421db5e4c633681685a6b34e827"
+      sha256 "d9721dc13618020e9055cb3a02f940aacf2a501e2b9f9410ff1c2b17aeb61ee1"
     end
   end
 
